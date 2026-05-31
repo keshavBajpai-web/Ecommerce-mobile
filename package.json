@@ -15,9 +15,9 @@
   "devDependencies": {},
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev":"node backend/server.js",
+    "dev":"node backend/Server.js",
     "build":"npm install && npm install  --prefix frontend && npm run build --prefix frontend",
-    "start":"node backend/server.js"
+    "start":"node backend/Server.js"
   },
   "keywords": [],
   "author": "",
