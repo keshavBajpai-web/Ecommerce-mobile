@@ -17,7 +17,7 @@ const port = process.env.PORT || 3200
 const __dirname = path.resolve()
 
 const corsOption = {
-    origin: "http://localhost:5173",
+    origin: "https://ecommerce-mobile-1.onrender.com",
     credentials: true
 }
 
