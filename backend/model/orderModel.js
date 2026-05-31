@@ -1,0 +1,40 @@
+import mongoose from "mongoose";
+
+const orderSchema = new mongoose.Schema({
+    userId: {
+        type: mongoose.Schema.Types.ObjectId,
+        ref: "User",
+        required: true
+    },
+    items: [
+        {
+            productId: {
+                type: mongoose.Schema.Types.ObjectId,
+                ref: "Product",
+                required: true
+            },
+            quantity: Number,
+            price: Number
+        }
+    ],
+    address: {
+        fullname: String,
+        addressLine: String,
+        phone: Number,
+        state: String,
+        city: String,
+        pincode: Number
+    },
+    totalAmount: Number,
+    paymentMethod: {
+        type: String,
+        default: "COD"
+    },
+    status: {
+        type: String, 
+        default: "Placed"
+    }
+}, {
+    timestamps: true
+})
+export default mongoose.model("Order", orderSchema)
